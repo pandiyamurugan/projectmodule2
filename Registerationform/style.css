@@ -1,0 +1,42 @@
+.formdetails .err-msg {
+    visibility: hidden;
+    margin: 5px 0 0;
+}
+
+
+.formdetails.error-details .err-msg {
+    color: red;
+    visibility: visible;
+}
+
+.formdetails.error-details input {
+    border: 2px solid red!important;
+}
+
+
+.formdetails.success-details .err-msg {
+    color: green;
+    visibility: visible;
+}
+
+.formdetails.success-details input {
+    border: 2px solid orange!important;
+}
+.signup-forms{
+    background-color:#a52a2a0f ;
+    border:2px solid #a52a2a0f ;
+}
+.forms-input-box{
+     padding: 15px;
+    border-radius: 30px;
+    background-color: #a52a2a1f;
+}
+.rgst-btns{
+ width:250px;
+ margin:10px auto;
+ padding:10px;
+     background-color: #a52a2a69;
+    border: 2px solid #a52a2a69;
+    border-radius: 30px
+}
+/* #a52a2a0f */
